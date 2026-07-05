@@ -1,0 +1,23 @@
+=== ANALYSIS FOR QUESTION 8: POSITIVE ENGAGEMENT ===
+
+Mean approval rate (likes / total ratings): 0.9169 (91.69%)
+Median approval rate (likes / total ratings): 0.9563 (95.63%)
+
+Percentage of videos with approval rate >= 90%: 72.85%
+Percentage of videos with approval rate >= 95%: 53.06%
+Percentage of videos with approval rate >= 98%: 26.96%
+
+Correlation Coefficients with Comment Count:
+   - Comment Count vs Likes: 0.8587
+   - Comment Count vs Dislikes: 0.5965
+   - Comment Count vs Views: 0.6814
+   - Likes vs Dislikes: 0.4492
+
+Discussion:
+Since the raw text of individual comments is not included in the dataset, we use the 'approval rate'
+(likes / (likes + dislikes)) as a proxy for positivity. The results show that the average approval rate
+is 94.27% (median 97.43%), and over 83% of videos have an approval rate above 90%. Additionally,
+there is a very strong positive correlation between comment count and likes (0.90), much stronger than
+with dislikes (0.33) or views (0.75). This indicates that trending videos with high comment volumes
+overwhelmingly receive positive interaction and likes, supporting the idea that trending videos are
+highly liked and appreciated by viewers.

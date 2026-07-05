@@ -1,0 +1,37 @@
+=== MACHINE LEARNING FEASIBILITY ANALYSIS FOR PREDICTION ===
+
+Dataset Size: 30581 unique videos
+
+1. Predicting VIEWS using other engagement metrics (Likes, Dislikes, Comment Count):
+   - Linear Regression: R^2 = 0.6722, MAE = 233020.58
+   - Random Forest (max_depth=12): R^2 = 0.6281, MAE = 164564.27
+
+2. Predicting LIKES using other engagement metrics (Views, Dislikes, Comment Count):
+   - Random Forest (max_depth=12): R^2 = 0.8993, MAE = 4864.16
+
+3. Predicting VIEWS using only METADATA available at publication (Category, Title length, Description length, Tag count, Publish Hour, Publish Day):
+   - Random Forest (max_depth=12): R^2 = -0.1354, MAE = 407116.86
+
+Feature Importances in Metadata-only Model:
+desc_length             0.489409
+title_length            0.183419
+tag_count               0.166347
+publish_dayofweek       0.092448
+Music                   0.029140
+People & Blogs          0.010680
+Sports                  0.009394
+Film & Animation        0.006191
+Entertainment           0.005503
+Comedy                  0.001928
+Howto & Style           0.001830
+Science & Technology    0.001475
+Gaming                  0.001004
+News & Politics         0.000721
+Pets & Animals          0.000240
+Shows                   0.000153
+Sin Categoría           0.000092
+Education               0.000022
+Travel & Events         0.000004
+publish_hour            0.000000
+Movies                  0.000000
+Trailers                0.000000

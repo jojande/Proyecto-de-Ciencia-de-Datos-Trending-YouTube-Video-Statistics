@@ -1,0 +1,206 @@
+=== ANALYSIS OF YOUTUBE TRENDING VIDEOS ===
+
+--- Q1: Category Frequencies ---
+                      Historical Appearances  Unique Videos  Percentage Unique
+category_name                                                                 
+Entertainment                           9819           7597              24.84
+People & Blogs                          5719           4642              15.18
+Sports                                  4342           3436              11.24
+News & Politics                         3752           3083              10.08
+Comedy                                  4343           2598               8.50
+Music                                   3946           2392               7.82
+Howto & Style                           2361           1892               6.19
+Film & Animation                        2157           1657               5.42
+Gaming                                  1459           1092               3.57
+Autos & Vehicles                         673            591               1.93
+Education                                769            565               1.85
+Science & Technology                     802            533               1.74
+Pets & Animals                           237            195               0.64
+Sin Categoría                            114            104               0.34
+Travel & Events                          119             97               0.32
+Shows                                     99             96               0.31
+Movies                                    11             10               0.03
+Trailers                                   2              1               0.00
+
+--- Q2: Category Likes and Dislikes ---
+Sorted by Average Likes (Descending):
+                      avg_likes  median_likes  total_likes  avg_dislikes  median_dislikes  total_dislikes
+category_name                                                                                            
+Music                  57338.92        5450.5    137154701       2051.59            148.5         4907403
+Sin Categoría          30576.88          99.5      3179996       7180.23              7.0          746744
+Comedy                 20842.98        4558.5     54150058        599.85            119.0         1558423
+Science & Technology   15579.59        3445.0      8303920        495.05             83.0          263861
+Gaming                 11734.16        3094.0     12813704        624.51             71.5          681968
+Entertainment           9344.20        1457.0     70987859        696.75             88.0         5293218
+Film & Animation        8526.60         863.0     14128580        408.66             47.0          677154
+Education               8408.91        1071.0      4751032        219.08             24.0          123780
+Sports                  7149.46        1809.5     24565536        384.36             65.0         1320663
+Howto & Style           5532.79        1237.5     10468032        236.43             25.0          447333
+Pets & Animals          5014.51         844.0       977830        155.74              8.0           30369
+People & Blogs          4388.10         527.0     20369553        261.77             39.0         1215151
+Travel & Events         3340.91         427.0       324068         72.90             15.0            7071
+Shows                   2940.80        2991.5       282317       1046.93            876.5          100505
+Movies                  2405.00         206.5        24050        103.40             25.0            1034
+Autos & Vehicles        1971.63         351.0      1165235         71.62             14.0           42325
+News & Politics         1835.61         251.0      5659199        191.10             28.0          589163
+Trailers                 138.00         138.0          138          9.00              9.0               9
+
+Sorted by Average Dislikes (Descending):
+                      avg_likes  median_likes  total_likes  avg_dislikes  median_dislikes  total_dislikes
+category_name                                                                                            
+Sin Categoría          30576.88          99.5      3179996       7180.23              7.0          746744
+Music                  57338.92        5450.5    137154701       2051.59            148.5         4907403
+Shows                   2940.80        2991.5       282317       1046.93            876.5          100505
+Entertainment           9344.20        1457.0     70987859        696.75             88.0         5293218
+Gaming                 11734.16        3094.0     12813704        624.51             71.5          681968
+Comedy                 20842.98        4558.5     54150058        599.85            119.0         1558423
+Science & Technology   15579.59        3445.0      8303920        495.05             83.0          263861
+Film & Animation        8526.60         863.0     14128580        408.66             47.0          677154
+Sports                  7149.46        1809.5     24565536        384.36             65.0         1320663
+People & Blogs          4388.10         527.0     20369553        261.77             39.0         1215151
+Howto & Style           5532.79        1237.5     10468032        236.43             25.0          447333
+Education               8408.91        1071.0      4751032        219.08             24.0          123780
+News & Politics         1835.61         251.0      5659199        191.10             28.0          589163
+Pets & Animals          5014.51         844.0       977830        155.74              8.0           30369
+Movies                  2405.00         206.5        24050        103.40             25.0            1034
+Travel & Events         3340.91         427.0       324068         72.90             15.0            7071
+Autos & Vehicles        1971.63         351.0      1165235         71.62             14.0           42325
+Trailers                 138.00         138.0          138          9.00              9.0               9
+
+--- Q3: Like/Dislike Ratio ---
+                        mean  median  ratio_of_sums
+category_name                                      
+Pets & Animals        112.37   71.89          32.20
+Music                  63.37   39.15          27.95
+Education              61.40   42.69          38.38
+Comedy                 57.24   38.30          34.75
+Gaming                 55.73   38.99          18.79
+Science & Technology   55.70   35.41          31.47
+Howto & Style          53.99   35.48          23.40
+Travel & Events        46.30   27.10          45.82
+Autos & Vehicles       38.10   30.00          27.53
+Sports                 37.62   20.43          18.60
+Film & Animation       32.89   17.13          20.86
+Entertainment          31.54   14.73          13.41
+People & Blogs         27.40   12.23          16.76
+Sin Categoría          21.80   13.90           4.26
+News & Politics        19.07    7.38           9.61
+Trailers               13.80   13.80          13.80
+Movies                  9.91    7.61          23.24
+Shows                   4.92    3.41           2.81
+
+--- Q4: Views/Comments Ratio ---
+Sorted by Mean Ratio (Views per Comment - lower means more comments per view):
+                          mean   median  ratio_of_sums
+category_name                                         
+Howto & Style           527.30   154.00         299.62
+Pets & Animals          536.91   140.78         199.14
+Movies                  649.10   619.57         707.28
+Travel & Events         775.62   131.82         114.93
+Shows                  1353.68  1294.10        1158.64
+Comedy                 2371.74   368.32         232.12
+Education              2675.74   154.79         155.81
+Gaming                 2691.49   199.21         151.44
+Sports                 3171.77   492.32         501.06
+Music                  8116.73   295.76         215.89
+Entertainment          8203.83   437.37         287.94
+Sin Categoría          8974.46   543.81          37.67
+Trailers               9804.00  9804.00        9804.00
+News & Politics        9961.53   262.72         275.72
+Film & Animation      10094.43   322.12         343.51
+People & Blogs        11515.55   388.89         306.81
+Autos & Vehicles      13548.83   192.93         237.23
+Science & Technology  20207.28   130.63         173.12
+
+--- Q5: Volume Over Time ---
+Daily Trending Video Volume Stats:
+count    205.000000
+mean     198.653659
+std        3.855484
+min      168.000000
+25%      199.000000
+50%      200.000000
+75%      200.000000
+max      200.000000
+
+--- Q6: Channels in Trending ---
+Top 20 most frequent channels:
+channel_title
+Troom Troom FR                  195
+Elhiwar Ettounsi                181
+sam zirah                       173
+Lama Faché                      171
+Marodi TV Sénégal               169
+VikatanTV                       167
+Touche pas à mon poste !        157
+Çukur                           151
+Topito                          150
+RadaanMedia                     147
+Lolywood                        143
+THIRU TV                        139
+Attessia TV                     137
+France Inter                    134
+WatchMojo Français              133
+Un gars une fille | Officiel    128
+BRICO SYMPA                     128
+Dr Nozman                       125
+Okay.africa                     124
+NDEKO ELIEZER TOKOKOMA          123
+
+Number of channels with exactly 1 appearance: 2765
+Sample of channels with exactly 1 appearance:
+channel_title
+Ayoub Hamraoui                         1
+Boujemaa Tv                            1
+KC 34500                               1
+كووورة مغربية وعالمية                  1
+Avner                                  1
+Espacio Fundación Telefónica Madrid    1
+Asma Lmnawar | أسما لمنور              1
+Lh99                                   1
+MODENA VOLLEY                          1
+korawbs1                               1
+OZ TV                                  1
+Jeremy LAUGIER                         1
+WYDAD Forever                          1
+Aminos Leo                             1
+ZYRRHIX                                1
+REPLAY                                 1
+MTV International                      1
+Crackz world                           1
+elbotola media                         1
+أخبار المغرب                           1
+
+--- Q7: Geography (States) ---
+State statistics (Sorted by total views):
+                            total_views  mean_views  total_likes  mean_likes  total_dislikes  mean_dislikes  video_count
+state                                                                                                                   
+Centre                        524078256   485257.64     15697900    14535.09         2001746        1853.47         1080
+Provence Alpes Cote D'azur    451727675   389084.99     17913410    15429.29          657645         566.45         1161
+Ile De France                 445027693   388331.32     18320973    15986.89          631832         551.34         1146
+Languedoc Roussillon          441593008   420965.69     15280776    14566.99          772433         736.35         1049
+Bourgogne                     435067053   426118.56     15962907    15634.58          599962         587.62         1021
+Limousin                      429977865   394113.53     14211951    13026.54          603776         553.42         1091
+Aquitaine                     410743733   372387.79     13597448    12327.70          697706         632.55         1103
+Franche Comte                 408160108   361203.64     12161538    10762.42          648181         573.61         1130
+Picardie                      401323655   363517.80     11589043    10497.32          497346         450.49         1104
+Haute Normandie               396966737   365194.79     14656652    13483.58          581738         535.18         1087
+Poitou Charentes              396088704   385300.30     15906560    15473.31          631992         614.78         1028
+Lorraine                      390226431   357350.21     13862653    12694.74          875999         802.20         1092
+Champagne Ardenne             377358768   346837.10     16158240    14851.32          597723         549.38         1088
+La Reunion                    373293818   354505.05     12030272    11424.76          630341         598.61         1053
+Basse Normandie               373244026   358888.49     10797104    10381.83          553149         531.87         1040
+Amapa                         372984669   331541.93     15663808    13923.38          617203         548.62         1125
+Alsace                        353767650   325453.22     13639209    12547.57          506801         466.24         1087
+Auvergne                      352744296   321846.99     11472049    10467.20          419699         382.94         1096
+Midi Pyrenees                 346425455   312095.00     11067123     9970.38          466119         419.93         1110
+Moyotte                       343378212   309071.30     10874158     9787.72          553380         498.09         1111
+Guadeloupe                    341850121   313336.50     12574283    11525.47          529969         485.76         1091
+Pays De La Loire              341183228   302467.40     10777715     9554.71          504186         446.97         1128
+Nord Pas De Calais            332477090   306996.39     12795767    11815.11          486401         449.12         1083
+Corse                         326429844   301970.25     10939737    10120.02          480755         444.73         1081
+Martinique                    317619686   305991.99     10062758     9694.37         1076952        1037.53         1038
+Guinaa                        309030568   283254.42     12093835    11085.09          488647         447.89         1091
+Bretagne                      294667195   264512.74     10304423     9249.93          421493         378.36         1114
+Rhone Alpes                   289118146   250752.95      8893516     7713.37          473000         410.23         1153
+
